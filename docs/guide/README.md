@@ -22,13 +22,13 @@ Type what is on your bench and the model follows:
 
 | You give | The model uses |
 |---|---|
-| bulb rating, its rated voltage, the supply voltage, heat fraction η | electrical power P = W (V/V_rated)^1.6 (a filament's resistance rises with temperature); heat into the zone η P |
-| zone length, width, height, wall loss U | loss conductance G = U·A, R_th = 1/G |
-| structure mass and its specific heat | heat capacity C = air + structure |
+| bulb rating, its rated voltage, the supply voltage, heat fraction η | electrical power $P = W (V/V_{rated})^{1.6}$ (a filament's resistance rises with temperature); heat into the zone $\eta P$ |
+| zone length, width, height, wall loss U | loss conductance $G = U \cdot A$, $R_{th} = 1/G$ |
+| structure mass and its specific heat | heat capacity $C$ = air + structure |
 | room temperature, bulb-to-sensor delay θ, sensor lag | the dead time and the DHT11's own lag |
 
-Derived and shown live: K (the rise at full power), τ = R_th·C, θ, the full-power temperature and
-the transfer function T(s)/u(s). Values marked ASSUMED in the code are placeholders until the
+Derived and shown live: K (the rise at full power), $\tau = R_{th} \cdot C$, θ, the full-power temperature and
+the transfer function $T(s)/u(s)$. Values marked ASSUMED in the code are placeholders until the
 bench is measured; mission T1 measures K, τ and θ.
 
 ## Missions

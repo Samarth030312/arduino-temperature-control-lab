@@ -52,7 +52,7 @@ With the default rig (a 60 W bulb in a 30 cm box, ESTIMATED until you measure yo
   switching about four times a minute; hysteresis halves the switching and widens the band.
 - **A moving average over 10 samples does nothing** when the sensor only changes once a second:
   the controller runs every 10 ms, the DHT11 does not.
-- **P leaves an offset**, smaller as Kp grows, until Kp is so large that P is on-off again.
+- **P leaves an offset**, smaller as $K_p$ grows, until $K_p$ is so large that P is on-off again.
 - **An integrator winds up** when the heater is limited; clamping fixes it.
 
 Rig sessions will be added under [results](results/README.md); every number above will then be
